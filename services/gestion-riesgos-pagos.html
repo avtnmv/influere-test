@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de riesgos y verificación de pagos | Influere Consultoría</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="page-body">
+  <main class="page-shell" aria-label="Servicio de gestión de riesgos">
+    <div class="page-head">
+      <a class="brand" href="../index.html" aria-label="Influere Consultoría">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span class="brand__text">
+          <span class="brand__title">Influere</span>
+          <span class="brand__subtitle">Consultoría</span>
+        </span>
+      </a>
+      <div class="page-head__actions">
+        <a class="page-head__link" href="../index.html#services">Servicios</a>
+        <a class="page-head__link page-head__link--primary" href="../contact.html">Contacto</a>
+      </div>
+    </div>
+
+    <section class="page-hero">
+      <div class="page-hero__main">
+        <span class="page-eyebrow">Servicio</span>
+        <h1 class="page-title">Gestión de riesgos y verificación de seguridad en operaciones de pago.</h1>
+        <p class="page-lead">
+          Esta línea de trabajo revisa circuitos de autorización, controles de validación, documentación de respaldo y criterios de escalado en operaciones sensibles. El enfoque combina disciplina operativa y encuadre jurídico para reducir exposición innecesaria.
+        </p>
+        <p class="page-note">
+          El servicio se dirige a revisión preventiva y a ordenación documental de incidencias. Si necesita una evaluación específica, utilice la página de contacto.
+        </p>
+      </div>
+
+      <aside class="page-hero__side">
+        <h2 class="page-hero__side-title">Foco de revisión</h2>
+        <ul class="page-side-list">
+          <li>Mapeo de autorizaciones, segregación de funciones y controles de doble validación.</li>
+          <li>Verificación de cambios de beneficiario, instrucciones urgentes y soportes de aprobación.</li>
+          <li>Registro de excepciones, incidencias y revisiones posteriores.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <div class="page-grid">
+      <article class="page-card">
+        <h2 class="page-card__title">Alcance</h2>
+        <ul class="page-list">
+          <li>Diagnóstico de puntos críticos en pagos digitales nacionales o transfronterizos.</li>
+          <li>Revisión de flujos de validación documental y operativa.</li>
+          <li>Diseño de criterios mínimos de evidencia para aprobaciones y excepciones.</li>
+        </ul>
+        <div class="page-card__actions">
+          <a class="button-link button-link--ghost" href="../contact.html">Solicitar consulta</a>
+        </div>
+      </article>
+
+      <article class="page-card">
+        <h2 class="page-card__title">Resultado esperado</h2>
+        <p class="page-card__text">
+          La revisión permite disponer de un marco interno más consistente para validar operaciones, documentar decisiones sensibles y reducir fricción en auditoría, seguimiento o interlocución con terceros.
+        </p>
+        <div class="page-card__actions">
+          <a class="button-link button-link--ghost" href="../contact.html">Ir a contacto</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="page-section" data-scenario-stepper>
+      <h2 class="page-section__title">Chequeo de criterio</h2>
+      <p class="page-section__text">Compruebe una secuencia mínima de validación para pagos con exposición reforzada.</p>
+
+      <div class="stepper">
+        <p class="stepper__progress" data-stepper-progress>Paso 1 de 3</p>
+        <span class="stepper__meter" aria-hidden="true"><span data-stepper-fill></span></span>
+
+        <div class="stepper__screens">
+          <article class="stepper__screen" data-step-screen data-correct="b" data-help-link="../blog/reduccion-riesgos-pagos-digitales.html" data-help-label="Revisar el artículo sobre pagos" >
+            <h3>1. Si se solicita modificar un beneficiario o una instrucción sensible, ¿qué control aporta mayor seguridad?</h3>
+            <label class="stepper__option"><input type="radio" name="risk-step-1" value="a" />Aceptar la modificación si el mensaje llega con apariencia corporativa.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-1" value="b" />Validar de forma independiente, por canal distinto y con trazabilidad documental.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-1" value="c" />Posponer toda revisión hasta el cierre mensual.</label>
+          </article>
+
+          <article class="stepper__screen" data-step-screen data-correct="c" data-help-link="../blog/reduccion-riesgos-pagos-digitales.html" data-help-label="Ver documentación de soporte" hidden>
+            <h3>2. ¿Qué documentación mejora la robustez de una operación transfronteriza?</h3>
+            <label class="stepper__option"><input type="radio" name="risk-step-2" value="a" />Solo el importe final y un comentario interno.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-2" value="b" />Únicamente un mensaje de aprobación informal.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-2" value="c" />Beneficiario verificado, jurisdicción, justificación, cadena de aprobación y soporte contractual.</label>
+          </article>
+
+          <article class="stepper__screen" data-step-screen data-correct="a" data-help-link="../contact.html" data-help-label="Solicitar revisión de controles" hidden>
+            <h3>3. Si se plantea una excepción por urgencia, ¿qué criterio es más defendible?</h3>
+            <label class="stepper__option"><input type="radio" name="risk-step-3" value="a" />Autorizar por escrito, documentar motivo, limitar alcance y revisar el caso posteriormente.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-3" value="b" />Suprimir todos los controles mientras persista la urgencia.</label>
+            <label class="stepper__option"><input type="radio" name="risk-step-3" value="c" />Evitar cualquier registro para no ralentizar la operación.</label>
+          </article>
+        </div>
+
+        <p class="stepper__hint" data-stepper-hint></p>
+        <div class="stepper__actions">
+          <button class="stepper__button" type="button" data-stepper-prev>Atrás</button>
+          <button class="stepper__button stepper__button--primary" type="button" data-stepper-next>Siguiente</button>
+        </div>
+
+        <div class="stepper__result" data-stepper-result hidden>
+          <div class="stepper__score" data-stepper-score></div>
+          <div class="stepper__links" data-stepper-links></div>
+          <div class="stepper__actions">
+            <button class="stepper__button" type="button" data-stepper-restart>Reiniciar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <h2 class="page-section__title">Entregables habituales</h2>
+      <ul class="page-list">
+        <li>Matriz de riesgos por tipo de operación, canal de instrucción y punto de aprobación.</li>
+        <li>Check-list documental para cambios de beneficiario, pagos urgentes y operaciones transfronterizas.</li>
+        <li>Nota de recomendaciones con prioridades de implantación y criterios de seguimiento.</li>
+      </ul>
+      <div class="page-links">
+        <a class="button-link" href="../contact.html">Solicitar consulta</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pie del sitio">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <article class="site-footer__brand-block">
+          <a class="brand" href="../index.html" aria-label="Influere Consultoría">
+            <span class="brand__logo" aria-hidden="true"></span>
+            <span class="brand__text">
+              <span class="brand__title">Influere</span>
+              <span class="brand__subtitle">Consultoría</span>
+            </span>
+          </a>
+          <p class="site-footer__summary">Consultoría jurídica y soporte documental para operaciones digitales y circuitos de pago.</p>
+          <p class="site-footer__legal-note">Espacio reservado para razón social, número de registro, NIF y domicilio social oficiales.</p>
+        </article>
+
+        <nav class="site-footer__group" aria-label="Mapa">
+          <h3 class="site-footer__title">Mapa</h3>
+          <a class="site-footer__link" href="../index.html">Inicio</a>
+          <a class="site-footer__link" href="../about.html">Empresa</a>
+          <a class="site-footer__link" href="../index.html#services">Servicios</a>
+          <a class="site-footer__link" href="../index.html#blog">Artículos</a>
+          <a class="site-footer__link" href="../contact.html">Contacto</a>
+        </nav>
+
+        <nav class="site-footer__group" aria-label="Servicios">
+          <h3 class="site-footer__title">Servicios</h3>
+          <a class="site-footer__link" href="acompanamiento-juridico.html">Resolución prejudicial</a>
+          <a class="site-footer__link" href="gestion-riesgos-pagos.html">Riesgos y pagos</a>
+          <a class="site-footer__link" href="proteccion-consumidor-digital.html">Consumidor digital</a>
+          <a class="site-footer__link" href="documentacion-juridica.html">Documentación jurídica</a>
+        </nav>
+
+        <section class="site-footer__group" aria-label="Aviso">
+          <h3 class="site-footer__title">Aviso jurídico</h3>
+          <p class="site-footer__summary">La organización presta servicios de consultoría y apoyo documental. No es una entidad bancaria ni ofrece servicios financieros regulados.</p>
+        </section>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div class="site-footer__bottom-main">
+          <p class="site-footer__copy">&copy; <span data-current-year>2026</span> Influere Consultoría.</p>
+          <p class="site-footer__legal">La prestación concreta del servicio depende de revisión previa y acuerdo escrito de alcance.</p>
+        </div>
+        <nav class="site-footer__policies" aria-label="Políticas">
+          <a class="site-footer__policy-link" href="../legal/privacy-policy.html">Política de privacidad</a>
+          <a class="site-footer__policy-link" href="../legal/user-agreement.html">Acuerdo de usuario</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
