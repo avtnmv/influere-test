@@ -1,25 +1,27 @@
 <!doctype html>
-<html lang="es">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Influere Consultoría | Asesoría jurídica y gestión de riesgos</title>
+  <meta name="description" content="Independent strategic financial dispute consultancy supporting consumer-rights and regulatory matters across the UK and Europe." />
+  <title>SFC Advisory | Strategic Financial Consultancy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo/company-mark.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div class="layout">
-    <header class="site-header" aria-label="Cabecera del sitio">
+    <header class="site-header" aria-label="Site header">
       <div class="site-header__inner">
         <div class="site-header__left">
           <div class="site-header__left-inner">
-            <a class="brand site-header__brand" href="index.html" aria-label="Influere Consultoría">
+            <a class="brand site-header__brand" href="#home" aria-label="Strategic Financial Consultancy">
               <span class="brand__logo" aria-hidden="true"></span>
               <span class="brand__text">
-                <span class="brand__title">Influere</span>
-                <span class="brand__subtitle">Consultoría</span>
+                <span class="brand__title">SFC</span>
+                <span class="brand__subtitle">Advisory</span>
               </span>
             </a>
           </div>
@@ -28,25 +30,17 @@
         <div class="site-header__right">
           <div class="site-header__right-inner">
             <div class="top-nav">
-              <button class="top-nav__burger" type="button" aria-label="Abrir menú" aria-expanded="false" data-menu-toggle>
+              <button class="top-nav__burger" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
                 <span class="top-nav__burger-line"></span>
                 <span class="top-nav__burger-line"></span>
                 <span class="top-nav__burger-line"></span>
               </button>
 
-              <nav class="top-nav__links" aria-label="Menú principal">
-                <a class="top-nav__link" href="about.html">Empresa</a>
-                <div class="top-nav__item top-nav__item--services">
-                  <a class="top-nav__link top-nav__link--drop top-nav__services-trigger" href="#services">Servicios</a>
-                  <div class="top-nav__services-menu" aria-label="Submenú de servicios">
-                    <a class="top-nav__service-link" href="services/acompanamiento-juridico.html">Acompañamiento jurídico y resolución prejudicial</a>
-                    <a class="top-nav__service-link" href="services/gestion-riesgos-pagos.html">Gestión de riesgos y verificación de pagos</a>
-                    <a class="top-nav__service-link" href="services/proteccion-consumidor-digital.html">Protección del consumidor digital</a>
-                    <a class="top-nav__service-link" href="services/documentacion-juridica.html">Documentación jurídica y dictámenes</a>
-                  </div>
-                </div>
-                <a class="top-nav__link" href="#blog">Artículos</a>
-                <a class="top-nav__link" href="contact.html">Contacto</a>
+              <nav class="top-nav__links" aria-label="Primary navigation">
+                <a class="top-nav__link" href="#home">Home</a>
+                <a class="top-nav__link" href="#services">Services</a>
+                <a class="top-nav__link" href="#about">About Us</a>
+                <a class="top-nav__link" href="#consultation">Contact</a>
               </nav>
             </div>
           </div>
@@ -54,277 +48,305 @@
       </div>
     </header>
 
-    <main class="hero" id="home">
-      <section class="hero__left">
-        <div class="hero__left-inner">
-          <div class="hero__content">
-            <span class="hero__eyebrow">Consultoría jurídica y criterio operativo</span>
-            <h1 class="hero__title">Asesoría jurídica y riesgos en entornos digitales.</h1>
-            <p class="hero__description">
-              Influere Consultoría presta apoyo en revisión documental, estructuración de reclamaciones, análisis de cumplimiento y reducción de riesgos en entornos digitales. El enfoque combina criterio jurídico, disciplina documental y seguimiento operativo con un estilo estrictamente profesional.
-            </p>
-            <div class="hero__actions">
-              <a class="button-link" href="contact.html">Solicitar consulta</a>
-              <a class="button-link button-link--ghost" href="#blog">Ver artículos recientes</a>
+    <main>
+      <section class="hero" id="home" aria-label="Strategic Financial Dispute Consultancy">
+        <div class="hero__inner">
+          <section class="hero__left">
+            <div class="hero__content">
+              <span class="hero__eyebrow">Independent consultancy across the UK and Europe</span>
+              <h1 class="hero__title">Strategic Financial Dispute Consultancy.</h1>
+              <p class="hero__description">Expert assistance in navigating consumer rights and banking regulations across the UK and Europe.</p>
+
+              <div class="hero__actions">
+                <a class="button-link" href="#consultation">Book a Free Consultation</a>
+                <a class="button-link button-link--ghost" href="#services">Explore Services</a>
+              </div>
+
+              <ul class="hero__points" aria-label="Key focus areas">
+                <li>Transaction analysis with clear evidential structure.</li>
+                <li>Administrative dispute support before formal escalation.</li>
+                <li>Regulatory documentation prepared for UK and European contexts.</li>
+              </ul>
             </div>
-          </div>
+          </section>
+
+          <section class="hero__right">
+            <article class="hero-panel hero-panel--form">
+              <span class="hero-panel__eyebrow">Preliminary Review</span>
+              <h2 class="hero-panel__title">Frame the matter before you escalate it.</h2>
+              <p class="hero-panel__subtitle">
+                Share the essential facts and our team will assess documentary readiness, consumer-rights positioning and the most suitable administrative route.
+              </p>
+
+              <div class="hero-panel__stats" aria-label="Consultancy scope">
+                <article class="hero-panel__stat">
+                  <p class="hero-panel__stat-label">Coverage</p>
+                  <p class="hero-panel__stat-value">UK &amp; Europe</p>
+                </article>
+                <article class="hero-panel__stat">
+                  <p class="hero-panel__stat-label">Focus</p>
+                  <p class="hero-panel__stat-value">Administrative disputes</p>
+                </article>
+                <article class="hero-panel__stat">
+                  <p class="hero-panel__stat-label">Approach</p>
+                  <p class="hero-panel__stat-value">Independent review</p>
+                </article>
+              </div>
+
+              <form class="hero-form" aria-label="Enquiry form" data-contact-form novalidate>
+                <div class="hero-form__grid">
+                  <label class="hero-form__field">
+                    <span>Full Name</span>
+                    <input type="text" name="hero-name" placeholder="Your full name" required />
+                  </label>
+                  <label class="hero-form__field">
+                    <span>Email Address</span>
+                    <input type="email" name="hero-email" placeholder="name@example.com" required />
+                  </label>
+                  <label class="hero-form__field">
+                    <span>Organisation</span>
+                    <input type="text" name="hero-company" placeholder="Company or organisation" />
+                  </label>
+                  <label class="hero-form__field">
+                    <span>Service Line</span>
+                    <select name="hero-service" required>
+                      <option value="">Select a service</option>
+                      <option value="transaction-audit">Transaction Audit &amp; Analysis</option>
+                      <option value="consumer-rights">Consumer Rights Advocacy</option>
+                      <option value="regulatory-liaison">Regulatory Liaison</option>
+                    </select>
+                  </label>
+                  <label class="hero-form__field hero-form__field--full">
+                    <span>Brief Outline</span>
+                    <textarea name="hero-message" placeholder="Summarise the dispute, the transaction background and the support you need." required></textarea>
+                  </label>
+                </div>
+
+                <p class="hero-form__note">
+                  We review scope, documentary completeness and the practical next step for administrative correspondence.
+                </p>
+
+                <div class="hero-form__actions">
+                  <button class="button-link button-link--light" type="submit">Submit Enquiry</button>
+                </div>
+
+                <p class="form-status form-status--light" aria-live="polite" data-form-status></p>
+
+                <p class="consent-note consent-note--light">
+                  By clicking, you agree to our <a href="legal/privacy-policy.html">Privacy Policy</a>.
+                </p>
+              </form>
+            </article>
+          </section>
         </div>
       </section>
 
-      <section class="hero__right">
-        <div class="hero__right-inner">
-          <article class="hero-panel hero-panel--form">
-            <span class="hero-panel__eyebrow">Consulta inicial</span>
-            <h2 class="hero-panel__title">Solicite una revisión preliminar.</h2>
-            <p class="hero-panel__subtitle">
-              Remita los datos esenciales del asunto y la línea de servicio correspondiente. El formulario está pensado para una primera clasificación jurídica y documental.
-            </p>
-
-            <form class="hero-form">
-              <div class="hero-form__grid">
-                <label class="hero-form__field">
-                  <span>Nombre</span>
-                  <input type="text" name="hero-name" placeholder="Nombre y apellidos" />
-                </label>
-                <label class="hero-form__field">
-                  <span>Correo</span>
-                  <input type="email" name="hero-email" placeholder="correo@dominio.com" />
-                </label>
-                <label class="hero-form__field">
-                  <span>Empresa</span>
-                  <input type="text" name="hero-company" placeholder="Empresa u organización" />
-                </label>
-                <label class="hero-form__field">
-                  <span>Servicio</span>
-                  <select name="hero-service">
-                    <option value="">Seleccione una línea</option>
-                    <option value="prejudicial">Resolución prejudicial</option>
-                    <option value="risk">Riesgos y pagos</option>
-                    <option value="consumer">Consumidor digital</option>
-                    <option value="docs">Documentación jurídica</option>
-                  </select>
-                </label>
-                <label class="hero-form__field hero-form__field--full">
-                  <span>Consulta</span>
-                  <textarea name="hero-message" placeholder="Describa brevemente el asunto, la documentación disponible y el objetivo de la revisión"></textarea>
-                </label>
-              </div>
-
-              <p class="hero-form__note">
-                Puede ampliar la información y adjuntar documentación en la página de contacto corporativo.
+      <section class="services" id="services" aria-labelledby="services-title">
+        <div class="section-shell">
+          <article class="section-block">
+            <div class="section-intro">
+              <span class="section-eyebrow">Services</span>
+              <h2 class="section-title" id="services-title">Targeted consultancy for disputes, documentation and regulatory contact.</h2>
+              <p class="section-lead">
+                Our work is designed for clients who need structured review, disciplined paperwork and a practical administrative strategy before matters become more costly.
               </p>
+            </div>
 
-              <div class="hero-form__actions">
-                <button class="button-link button-link--light" type="submit">Enviar consulta</button>
-                <a class="button-link button-link--ghost-light" href="contact.html">Abrir formulario completo</a>
+            <div class="services__grid">
+              <article class="service-card">
+                <span class="service-card__index">01</span>
+                <h3 class="service-card__name">Transaction Audit &amp; Analysis</h3>
+                <p class="service-card__text">
+                  Review of banking transactions against international security protocols, control frameworks and supporting evidence.
+                </p>
+              </article>
+
+              <article class="service-card">
+                <span class="service-card__index">02</span>
+                <h3 class="service-card__name">Consumer Rights Advocacy</h3>
+                <p class="service-card__text">
+                  Guidance on pre-action dispute resolution with financial platforms, payment providers and related consumer-rights matters.
+                </p>
+              </article>
+
+              <article class="service-card">
+                <span class="service-card__index">03</span>
+                <h3 class="service-card__name">Regulatory Liaison</h3>
+                <p class="service-card__text">
+                  Assistance with preparing records, timelines and supporting papers for official enquiries to supervisory authorities.
+                </p>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-shell">
+          <article class="section-block">
+            <div class="about__layout">
+              <div class="section-intro">
+                <span class="section-eyebrow">About Us</span>
+                <h2 class="section-title" id="about-title">Independent financial monitoring expertise with a cross-border perspective.</h2>
+                <p class="section-lead">
+                  We are an independent expert group with deep expertise in financial monitoring. We help clients protect their interests through administrative consultancy and cross-border legal frameworks.
+                </p>
               </div>
-            </form>
+
+              <div class="about__highlights" aria-label="Working principles">
+                <article class="about-highlight">
+                  <h3 class="about-highlight__title">Independent assessment</h3>
+                  <p class="about-highlight__text">Each matter is reviewed on the basis of transaction evidence, correspondence, platform terms and regulatory context.</p>
+                </article>
+                <article class="about-highlight">
+                  <h3 class="about-highlight__title">Structured documentation</h3>
+                  <p class="about-highlight__text">We organise facts, chronology and supporting documents so that submissions are coherent and ready for scrutiny.</p>
+                </article>
+                <article class="about-highlight">
+                  <h3 class="about-highlight__title">Administrative focus</h3>
+                  <p class="about-highlight__text">Our consultancy supports pre-action positioning and official enquiries without offering regulated legal services.</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="team__grid" aria-label="Consultancy team">
+              <article class="team-card">
+                <div class="team-card__media">
+                  <img src="assets/team/senior-financial-consultant.jpg" alt="Senior Financial Consultant" loading="lazy" />
+                </div>
+                <div class="team-card__body">
+                  <h3 class="team-card__role">Senior Financial Consultant</h3>
+                  <p class="team-card__text">Leads transaction reconstruction, evidential review and dispute analysis for complex payment histories.</p>
+                </div>
+              </article>
+
+              <article class="team-card">
+                <div class="team-card__media">
+                  <img src="assets/team/compliance-specialist.jpg" alt="Compliance Specialist" loading="lazy" />
+                </div>
+                <div class="team-card__body">
+                  <h3 class="team-card__role">Compliance Specialist</h3>
+                  <p class="team-card__text">Focuses on internal controls, disclosure standards and regulatory consistency across UK and European frameworks.</p>
+                </div>
+              </article>
+
+              <article class="team-card">
+                <div class="team-card__media">
+                  <img src="assets/team/head-of-consultancy.jpg" alt="Head of Consultancy" loading="lazy" />
+                </div>
+                <div class="team-card__body">
+                  <h3 class="team-card__role">Head of Consultancy</h3>
+                  <p class="team-card__text">Oversees case strategy, client coordination and preparation for administrative engagement with third parties.</p>
+                </div>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="consultation" id="consultation" aria-labelledby="consultation-title">
+        <div class="section-shell">
+          <article class="section-block section-block--dark">
+            <div class="consultation__grid">
+              <div>
+                <span class="section-eyebrow section-eyebrow--light">Consultation</span>
+                <h2 class="section-title section-title--light" id="consultation-title">Prepare the right information before we speak.</h2>
+                <p class="section-lead section-lead--light">
+                  A concise chronology, relevant platform correspondence, transaction references and the outcome you seek will help us review the matter efficiently.
+                </p>
+
+                <div class="consultation__steps">
+                  <article class="consultation-step">
+                    <span class="consultation-step__number">1</span>
+                    <h3 class="consultation-step__title">Set out the timeline</h3>
+                    <p class="consultation-step__text">Identify when the issue began, what action was taken and what response has already been received.</p>
+                  </article>
+                  <article class="consultation-step">
+                    <span class="consultation-step__number">2</span>
+                    <h3 class="consultation-step__title">Gather the evidence</h3>
+                    <p class="consultation-step__text">Keep statements, platform notices, terms, receipts and communication logs ready for review.</p>
+                  </article>
+                  <article class="consultation-step">
+                    <span class="consultation-step__number">3</span>
+                    <h3 class="consultation-step__title">Define the objective</h3>
+                    <p class="consultation-step__text">Clarify whether you need a recovery strategy, documentary preparation or support for a regulatory approach.</p>
+                  </article>
+                </div>
+              </div>
+
+              <aside class="consultation__card">
+                <p class="consultation__card-label">Next Step</p>
+                <h3 class="consultation__card-title">Need a separate contact page for a fuller brief?</h3>
+                <p class="consultation__card-text">
+                  Use the dedicated form if your matter requires a longer summary or follow-up scheduling with the consultancy team.
+                </p>
+                <div class="consultation__actions">
+                  <a class="button-link" href="contact.html">Open Contact Page</a>
+                  <a class="button-link button-link--ghost-light" href="about.html">Learn More About Us</a>
+                </div>
+              </aside>
+            </div>
           </article>
         </div>
       </section>
     </main>
 
-    <section class="reasons" id="about-preview" aria-label="Base de criterio">
-      <div class="reasons__inner">
-        <h2 class="reasons__title">Base de criterio</h2>
-        <div class="reasons__grid">
-          <article class="reasons-card">
-            <span class="reasons-card__number">1</span>
-            <h3 class="reasons-card__title">Rigor jurídico aplicado</h3>
-            <p class="reasons-card__text">
-              El análisis parte de contratos, términos aplicables, comunicaciones y evidencia verificable para fijar una posición técnica coherente.
-            </p>
-          </article>
-
-          <article class="reasons-card">
-            <span class="reasons-card__number">2</span>
-            <h3 class="reasons-card__title">Trazabilidad documental</h3>
-            <p class="reasons-card__text">
-              La documentación se organiza con referencias claras, cronología estable y criterios de consistencia para reducir fricción en revisiones posteriores.
-            </p>
-          </article>
-
-          <article class="reasons-card">
-            <span class="reasons-card__number">3</span>
-            <h3 class="reasons-card__title">Gestión preventiva del riesgo</h3>
-            <p class="reasons-card__text">
-              Las medidas se orientan a reforzar controles, validar operaciones y ordenar decisiones con impacto legal o económico.
-            </p>
-          </article>
-
-          <article class="reasons-card">
-            <span class="reasons-card__number">4</span>
-            <h3 class="reasons-card__title">Coordinación con partes implicadas</h3>
-            <p class="reasons-card__text">
-              La comunicación con proveedores, plataformas y consumidores se estructura con tono profesional, agenda definida y soporte documental suficiente.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="investigations" id="blog" aria-label="Artículos recientes">
-      <div class="investigations__inner">
-        <h2 class="investigations__title">Artículos recientes</h2>
-        <div class="investigations__grid">
-          <a class="investigations-card" href="blog/reduccion-riesgos-pagos-digitales.html">
-            <div class="investigations-card__cover" style="background-image: linear-gradient(135deg, rgba(23, 62, 168, 0.74), rgba(111, 143, 232, 0.36)), url('assets/blog/articulo-pagos.jpg');" aria-hidden="true"></div>
-            <div class="investigations-card__body">
-              <span class="investigations-card__meta">Pagos internacionales</span>
-              <h3 class="investigations-card__title">Métodos de reducción de riesgos en pagos digitales internacionales</h3>
-              <p class="investigations-card__text">Controles previos, validación documental y disciplina operativa para operaciones transfronterizas.</p>
-              <span class="investigations-card__cta">Leer artículo</span>
-            </div>
-          </a>
-
-          <a class="investigations-card" href="blog/estandares-europeos-consumidor.html">
-            <div class="investigations-card__cover" style="background-image: linear-gradient(135deg, rgba(36, 85, 80, 0.72), rgba(109, 190, 180, 0.32)), url('assets/blog/articulo-consumidor.jpg');" aria-hidden="true"></div>
-            <div class="investigations-card__body">
-              <span class="investigations-card__meta">Consumo digital</span>
-              <h3 class="investigations-card__title">Estándares europeos de protección de los derechos del consumidor</h3>
-              <p class="investigations-card__text">Información precontractual, reclamaciones y obligaciones de diligencia en servicios digitales.</p>
-              <span class="investigations-card__cta">Leer artículo</span>
-            </div>
-          </a>
-
-          <a class="investigations-card" href="blog/metodologia-resolucion-prejudicial.html">
-            <div class="investigations-card__cover" style="background-image: linear-gradient(135deg, rgba(91, 69, 29, 0.72), rgba(208, 178, 122, 0.36)), url('assets/blog/articulo-resolucion.jpg');" aria-hidden="true"></div>
-            <div class="investigations-card__body">
-              <span class="investigations-card__meta">Controversias</span>
-              <h3 class="investigations-card__title">Metodología de resolución prejudicial con proveedores de servicios</h3>
-              <p class="investigations-card__text">Secuencia documental, reclamación jurídica inicial y calendario de negociación.</p>
-              <span class="investigations-card__cta">Leer artículo</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="services" id="services" aria-label="Servicios">
-      <div class="services__inner">
-        <h2 class="services__title">Servicios</h2>
-        <div class="services__grid">
-          <article class="service-card">
-            <span class="service-card__icon service-card__icon--legal" aria-hidden="true"></span>
-            <div class="service-card__body">
-              <h3 class="service-card__name">Acompañamiento jurídico y resolución prejudicial de controversias</h3>
-              <p class="service-card__text">Análisis del expediente, preparación de reclamación jurídica, estrategia de negociación y seguimiento ordenado con proveedores o contrapartes.</p>
-              <div class="service-card__links">
-                <a class="service-card__link" href="services/acompanamiento-juridico.html">Ver servicio</a>
-                <a class="service-card__link" href="contact.html">Ir a contacto</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <span class="service-card__icon service-card__icon--risk" aria-hidden="true"></span>
-            <div class="service-card__body">
-              <h3 class="service-card__name">Gestión de riesgos y verificación de seguridad en operaciones de pago</h3>
-              <p class="service-card__text">Diseño de controles, revisión de flujos de aprobación y validación de operaciones sensibles en contextos transfronterizos.</p>
-              <div class="service-card__links">
-                <a class="service-card__link" href="services/gestion-riesgos-pagos.html">Ver servicio</a>
-                <a class="service-card__link" href="contact.html">Ir a contacto</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <span class="service-card__icon service-card__icon--consumer" aria-hidden="true"></span>
-            <div class="service-card__body">
-              <h3 class="service-card__name">Protección de los derechos del consumidor en entornos digitales</h3>
-              <p class="service-card__text">Revisión de información precontractual, reclamaciones de consumo, condiciones de plataforma y criterios de diligencia exigibles.</p>
-              <div class="service-card__links">
-                <a class="service-card__link" href="services/proteccion-consumidor-digital.html">Ver servicio</a>
-                <a class="service-card__link" href="contact.html">Ir a contacto</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <span class="service-card__icon service-card__icon--docs" aria-hidden="true"></span>
-            <div class="service-card__body">
-              <h3 class="service-card__name">Preparación de documentación jurídica y dictámenes periciales</h3>
-              <p class="service-card__text">Redacción de reclamaciones, informes técnicos, memorandos de análisis y opinión experta con estructura documental sólida.</p>
-              <div class="service-card__links">
-                <a class="service-card__link" href="services/documentacion-juridica.html">Ver servicio</a>
-                <a class="service-card__link" href="contact.html">Ir a contacto</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="approach" id="contact-preview" aria-label="Coordinación y consulta">
-      <div class="approach__inner">
-        <h2 class="approach__title">Coordinación y consulta</h2>
-        <p class="approach__text">
-          El sitio ofrece una visión general de la actividad, de las líneas de servicio y de la base de conocimiento. La evaluación concreta de un asunto requiere revisión documental previa y una definición clara del alcance de trabajo.
-        </p>
-        <p class="approach__text">
-          Si necesita una consulta, puede remitir el contexto inicial, los documentos relevantes y el objetivo de revisión a través de la página de contacto.
-        </p>
-        <div class="approach__actions">
-          <a class="button-link" href="contact.html">Abrir contacto</a>
-          <a class="button-link button-link--ghost" href="about.html">Conocer la empresa</a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="site-footer" aria-label="Pie del sitio">
+    <footer class="site-footer" aria-label="Site footer">
       <div class="site-footer__inner">
         <div class="site-footer__top">
           <article class="site-footer__brand-block">
-            <a class="brand" href="index.html" aria-label="Influere Consultoría">
+            <a class="brand" href="#home" aria-label="Strategic Financial Consultancy">
               <span class="brand__logo" aria-hidden="true"></span>
               <span class="brand__text">
-                <span class="brand__title">Influere</span>
-                <span class="brand__subtitle">Consultoría</span>
+                <span class="brand__title">SFC</span>
+                <span class="brand__subtitle">Advisory</span>
               </span>
             </a>
             <p class="site-footer__summary">
-              Consultoría jurídica, revisión documental y gestión de riesgos aplicadas a relaciones comerciales y operaciones digitales.
+              Independent consultancy for financial disputes, consumer-rights positioning and regulatory documentation across the UK and Europe.
             </p>
-            <p class="site-footer__legal-note">
-              Espacio reservado para denominación social, número de registro, NIF y domicilio social oficiales de la compañía.
-            </p>
+            <ul class="site-footer__registry" aria-label="Company details">
+              <li><span>Operating Name</span><strong>SFC Advisory</strong></li>
+              <li><span>Coverage</span><strong>United Kingdom and Europe</strong></li>
+              <li><span>Publication Status</span><strong>Corporate registration details supplied during onboarding and engagement.</strong></li>
+            </ul>
           </article>
 
-          <nav class="site-footer__group" aria-label="Enlaces principales">
-            <h3 class="site-footer__title">Mapa</h3>
-            <a class="site-footer__link" href="index.html">Inicio</a>
-            <a class="site-footer__link" href="about.html">Empresa</a>
-            <a class="site-footer__link" href="index.html#services">Servicios</a>
-            <a class="site-footer__link" href="index.html#blog">Artículos</a>
-            <a class="site-footer__link" href="contact.html">Contacto</a>
+          <nav class="site-footer__group" aria-label="Main links">
+            <h3 class="site-footer__title">Navigation</h3>
+            <a class="site-footer__link" href="#home">Home</a>
+            <a class="site-footer__link" href="#services">Services</a>
+            <a class="site-footer__link" href="#about">About Us</a>
+            <a class="site-footer__link" href="#consultation">Contact</a>
           </nav>
 
-          <nav class="site-footer__group" aria-label="Líneas de servicio">
-            <h3 class="site-footer__title">Prácticas</h3>
-            <a class="site-footer__link" href="services/acompanamiento-juridico.html">Resolución prejudicial</a>
-            <a class="site-footer__link" href="services/gestion-riesgos-pagos.html">Riesgos y pagos</a>
-            <a class="site-footer__link" href="services/proteccion-consumidor-digital.html">Consumidor digital</a>
-            <a class="site-footer__link" href="services/documentacion-juridica.html">Documentación jurídica</a>
+          <nav class="site-footer__group" aria-label="Company pages">
+            <h3 class="site-footer__title">Pages</h3>
+            <a class="site-footer__link" href="about.html">Company Profile</a>
+            <a class="site-footer__link" href="contact.html">Consultation Form</a>
+            <a class="site-footer__link" href="legal/privacy-policy.html">Privacy Policy</a>
+            <a class="site-footer__link" href="legal/terms-of-service.html">Terms of Service</a>
+            <a class="site-footer__link" href="legal/cookie-policy.html">Cookie Policy</a>
           </nav>
 
-          <section class="site-footer__group" aria-label="Contacto resumido">
-            <h3 class="site-footer__title">Aviso jurídico</h3>
-            <p class="site-footer__summary">
-              La organización presta servicios de consultoría y apoyo documental. No es una entidad bancaria ni presta servicios financieros regulados.
+          <section class="site-footer__group" aria-label="Legal notice">
+            <h3 class="site-footer__title">Legal Notice</h3>
+            <p class="site-footer__legal-note">
+              SFC Advisory is an independent consultancy. The website describes administrative support, documentary preparation and cross-border dispute consultancy only. It does not offer regulated legal services.
             </p>
-            <a class="site-footer__link" href="contact.html">Canales de contacto</a>
           </section>
         </div>
 
         <div class="site-footer__bottom">
           <div class="site-footer__bottom-main">
-            <p class="site-footer__copy">&copy; <span data-current-year>2026</span> Influere Consultoría. Todos los derechos reservados.</p>
-            <p class="site-footer__legal">La información del sitio tiene finalidad corporativa e informativa. La prestación concreta de servicios depende de revisión previa y acuerdo escrito de alcance.</p>
+            <p class="site-footer__copy">&copy; <span data-current-year>2026</span> SFC Advisory. All rights reserved.</p>
+            <p class="site-footer__legal">This website is provided for general corporate information and consultancy enquiries.</p>
           </div>
 
-          <nav class="site-footer__policies" aria-label="Políticas legales">
-            <a class="site-footer__policy-link" href="legal/privacy-policy.html">Política de privacidad</a>
-            <a class="site-footer__policy-link" href="legal/user-agreement.html">Acuerdo de usuario</a>
+          <nav class="site-footer__policies" aria-label="Legal policies">
+            <a class="site-footer__policy-link" href="legal/privacy-policy.html">Privacy Policy</a>
+            <a class="site-footer__policy-link" href="legal/terms-of-service.html">Terms of Service</a>
+            <a class="site-footer__policy-link" href="legal/cookie-policy.html">Cookie Policy</a>
           </nav>
         </div>
       </div>
@@ -332,29 +354,23 @@
 
     <aside class="mobile-menu" aria-hidden="true" data-mobile-menu>
       <div class="mobile-menu__head">
-        <a class="brand" href="index.html" aria-label="Influere Consultoría">
+        <a class="brand" href="#home" aria-label="Strategic Financial Consultancy">
           <span class="brand__logo" aria-hidden="true"></span>
           <span class="brand__text">
-            <span class="brand__title">Influere</span>
-            <span class="brand__subtitle">Consultoría</span>
+            <span class="brand__title">SFC</span>
+            <span class="brand__subtitle">Advisory</span>
           </span>
         </a>
-        <button class="mobile-menu__close" type="button" aria-label="Cerrar menú" data-menu-close>&times;</button>
+        <button class="mobile-menu__close" type="button" aria-label="Close menu" data-menu-close>&times;</button>
       </div>
 
-      <nav class="mobile-menu__nav" aria-label="Menú móvil">
-        <a class="mobile-menu__item" href="about.html">Empresa</a>
-        <div class="mobile-menu__group">
-          <span class="mobile-menu__title">Servicios</span>
-          <div class="mobile-menu__services">
-            <a class="mobile-menu__service" href="services/acompanamiento-juridico.html">Acompañamiento jurídico</a>
-            <a class="mobile-menu__service" href="services/gestion-riesgos-pagos.html">Gestión de riesgos y pagos</a>
-            <a class="mobile-menu__service" href="services/proteccion-consumidor-digital.html">Consumidor digital</a>
-            <a class="mobile-menu__service" href="services/documentacion-juridica.html">Documentación jurídica</a>
-          </div>
-        </div>
-        <a class="mobile-menu__item" href="#blog">Artículos</a>
-        <a class="mobile-menu__item" href="contact.html">Contacto</a>
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a class="mobile-menu__item" href="#home">Home</a>
+        <a class="mobile-menu__item" href="#services">Services</a>
+        <a class="mobile-menu__item" href="#about">About Us</a>
+        <a class="mobile-menu__item" href="#consultation">Contact</a>
+        <a class="mobile-menu__item" href="about.html">Company Profile</a>
+        <a class="mobile-menu__item" href="contact.html">Consultation Form</a>
       </nav>
     </aside>
   </div>

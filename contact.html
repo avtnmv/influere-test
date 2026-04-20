@@ -1,173 +1,196 @@
 <!doctype html>
-<html lang="es">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contacto | Influere Consultoría</title>
+  <meta name="description" content="Book a free consultation with our strategic financial dispute consultancy team." />
+  <title>Contact | Strategic Financial Consultancy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo/company-mark.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body class="page-body">
-  <main class="page-shell" aria-label="Contacto">
+  <main class="page-shell" aria-label="Contact the consultancy">
     <div class="page-head">
-      <a class="brand" href="index.html" aria-label="Influere Consultoría">
+      <a class="brand" href="index.html" aria-label="Strategic Financial Consultancy">
         <span class="brand__logo" aria-hidden="true"></span>
         <span class="brand__text">
-          <span class="brand__title">Influere</span>
-          <span class="brand__subtitle">Consultoría</span>
+          <span class="brand__title">SFC</span>
+          <span class="brand__subtitle">Advisory</span>
         </span>
       </a>
+
       <div class="page-head__actions">
-        <a class="page-head__link" href="index.html">Inicio</a>
-        <a class="page-head__link" href="about.html">Empresa</a>
+        <a class="page-head__link" href="index.html">Home</a>
+        <a class="page-head__link" href="index.html#services">Services</a>
+        <a class="page-head__link" href="about.html">About Us</a>
+        <a class="page-head__link page-head__link--primary" href="index.html#services">View Services</a>
       </div>
     </div>
 
     <section class="page-hero">
       <div class="page-hero__main">
-        <span class="page-eyebrow">Contacto</span>
-        <h1 class="page-title">Remita una consulta inicial y la documentación disponible.</h1>
+        <span class="page-eyebrow">Contact</span>
+        <h1 class="page-title">Book a free consultation with our specialist team.</h1>
         <p class="page-lead">
-          Para una evaluación ordenada, conviene identificar los hechos relevantes, la contraparte implicada, las fechas clave y los documentos esenciales. El equipo revisa la solicitud y define el siguiente paso adecuado al alcance requerido.
+          Use this form to outline the dispute, the transaction background and the support you need. We review matters for scope, evidential clarity and administrative suitability.
         </p>
         <p class="page-note">
-          La página incorpora espacio para teléfono, correo y dirección física. Los datos oficiales de la compañía y sus canales definitivos deben completarse con la información corporativa validada.
+          This website is operated by an independent consultancy. A completed form does not create a solicitor-client relationship or a regulated legal retainer.
         </p>
       </div>
 
       <aside class="page-hero__side">
-        <h2 class="page-hero__side-title">Qué conviene enviar</h2>
+        <h2 class="page-hero__side-title">What to include</h2>
         <ul class="page-side-list">
-          <li>Resumen cronológico breve con fechas, contraparte y objetivo de la consulta.</li>
-          <li>Contrato, términos aplicables, comprobantes y comunicaciones relevantes.</li>
-          <li>Indicación del plazo disponible y del resultado práctico que desea obtener.</li>
+          <li>A concise timeline of events and any dates that are commercially important.</li>
+          <li>Relevant statements, platform notices, transaction references and correspondence.</li>
+          <li>The practical outcome you are seeking and any authority already contacted.</li>
         </ul>
       </aside>
     </section>
 
     <div class="contact-grid">
       <section class="contact-panel">
-        <h2 class="contact-panel__title">Formulario de contacto</h2>
-        <p class="contact-panel__text">Complete los campos esenciales para que la revisión preliminar pueda clasificarse con criterio jurídico y operativo.</p>
-        <form class="contact-form">
+        <h2 class="contact-panel__title">Consultation form</h2>
+        <p class="contact-panel__text">Provide the core details so that we can identify the most appropriate service line and next step.</p>
+
+        <form class="contact-form" data-contact-form novalidate>
           <div class="form-grid">
             <label class="form-field">
-              <span>Nombre y apellidos</span>
-              <input type="text" name="name" placeholder="Indique su nombre" />
+              <span>Full Name</span>
+              <input type="text" name="name" placeholder="Your full name" required />
             </label>
             <label class="form-field">
-              <span>Empresa u organización</span>
-              <input type="text" name="company" placeholder="Si procede" />
+              <span>Organisation</span>
+              <input type="text" name="company" placeholder="Company or organisation" />
             </label>
             <label class="form-field">
-              <span>Correo electrónico</span>
-              <input type="email" name="email" placeholder="correo@dominio.com" />
+              <span>Email Address</span>
+              <input type="email" name="email" placeholder="name@example.com" required />
             </label>
             <label class="form-field">
-              <span>Teléfono</span>
-              <input type="tel" name="phone" placeholder="Número de contacto" />
+              <span>Telephone</span>
+              <input type="tel" name="phone" placeholder="Optional contact number" />
             </label>
             <label class="form-field form-field--full">
-              <span>Tipo de asunto</span>
-              <select name="matter">
-                <option value="">Seleccione una opción</option>
-                <option value="prejudicial">Resolución prejudicial de controversias</option>
-                <option value="risk">Gestión de riesgos y pagos</option>
-                <option value="consumer">Consumidor digital</option>
-                <option value="docs">Documentación jurídica y dictamen</option>
+              <span>Service Line</span>
+              <select name="matter" required>
+                <option value="">Select a service</option>
+                <option value="transaction-audit">Transaction Audit &amp; Analysis</option>
+                <option value="consumer-rights">Consumer Rights Advocacy</option>
+                <option value="regulatory-liaison">Regulatory Liaison</option>
               </select>
             </label>
             <label class="form-field form-field--full">
-              <span>Mensaje</span>
-              <textarea name="message" placeholder="Describa el contexto, la documentación disponible y el objetivo de revisión"></textarea>
+              <span>Summary of Matter</span>
+              <textarea name="message" placeholder="Describe the dispute, the transaction history and the documents available for review." required></textarea>
             </label>
           </div>
-          <p class="form-note">Al remitir una consulta, declara que la información facilitada es exacta a su leal saber y que comprende el tratamiento de datos descrito en la política de privacidad.</p>
-          <button class="button-link" type="submit">Enviar consulta</button>
+
+          <p class="form-note">
+            We recommend attaching a clean chronology and the most relevant supporting records before any follow-up discussion.
+          </p>
+
+          <button class="button-link" type="submit">Submit Consultation Request</button>
+          <p class="form-status" aria-live="polite" data-form-status></p>
+          <p class="consent-note">
+            By clicking, you agree to our <a href="legal/privacy-policy.html">Privacy Policy</a>.
+          </p>
         </form>
       </section>
 
       <section class="contact-panel">
-        <h2 class="contact-panel__title">Canales previstos</h2>
-        <p class="contact-panel__text">Complete estos bloques con los datos corporativos oficiales antes de publicar la versión definitiva del sitio.</p>
+        <h2 class="contact-panel__title">Initial review standards</h2>
+        <p class="contact-panel__text">We work best when the facts are documented and the intended outcome is clearly defined.</p>
+
         <div class="contact-stack">
           <article class="contact-card">
-            <p class="contact-card__label">Teléfono corporativo</p>
-            <p class="contact-card__value">[Espacio reservado para número oficial]</p>
-            <p class="contact-card__text">Canal para coordinación inicial y confirmación de disponibilidad.</p>
+            <p class="contact-card__label">Scope</p>
+            <p class="contact-card__value">Administrative consultancy only</p>
+            <p class="contact-card__text">We review evidence, shape correspondence and prepare supporting material for structured next steps.</p>
           </article>
+
           <article class="contact-card">
-            <p class="contact-card__label">Correo electrónico</p>
-            <p class="contact-card__value">[Espacio reservado para correo oficial]</p>
-            <p class="contact-card__text">Dirección recomendada para remisión de documentos y trazabilidad del expediente.</p>
+            <p class="contact-card__label">Readiness</p>
+            <p class="contact-card__value">Evidence-first assessment</p>
+            <p class="contact-card__text">Transaction records, communications and applicable terms should be available for any useful preliminary view.</p>
           </article>
+
           <article class="contact-card">
-            <p class="contact-card__label">Dirección física</p>
-            <p class="contact-card__value">[Espacio reservado para domicilio social y oficina]</p>
-            <p class="contact-card__text">Debe coincidir con los datos corporativos incluidos en el bloque legal del pie del sitio.</p>
+            <p class="contact-card__label">Confidentiality</p>
+            <p class="contact-card__value">Handled with professional care</p>
+            <p class="contact-card__text">Submitted material is reviewed in line with the privacy standards set out on the site.</p>
           </article>
         </div>
       </section>
     </div>
 
     <section class="page-section">
-      <h2 class="page-section__title">Información previa útil</h2>
+      <h2 class="page-section__title">Suitable matters for an initial discussion</h2>
       <ul class="page-list">
-        <li>Agrupe la documentación por fecha y por canal para facilitar el análisis inicial.</li>
-        <li>Señale con precisión qué hechos están confirmados y qué extremos requieren verificación adicional.</li>
-        <li>Indique si existe un plazo contractual, regulatorio o comercial que deba observarse.</li>
+        <li>Disputes involving transaction handling, evidential gaps or platform responses.</li>
+        <li>Consumer-rights issues connected with payment services, banking channels or online financial platforms.</li>
+        <li>Preparation of timelines, annexes and formal material for complaints or supervisory enquiries.</li>
       </ul>
     </section>
   </main>
 
-  <footer class="site-footer" aria-label="Pie del sitio">
+  <footer class="site-footer" aria-label="Site footer">
     <div class="site-footer__inner">
       <div class="site-footer__top">
         <article class="site-footer__brand-block">
-          <a class="brand" href="index.html" aria-label="Influere Consultoría">
+          <a class="brand" href="index.html" aria-label="Strategic Financial Consultancy">
             <span class="brand__logo" aria-hidden="true"></span>
             <span class="brand__text">
-              <span class="brand__title">Influere</span>
-              <span class="brand__subtitle">Consultoría</span>
+              <span class="brand__title">SFC</span>
+              <span class="brand__subtitle">Advisory</span>
             </span>
           </a>
-          <p class="site-footer__summary">Consultoría jurídica y revisión documental aplicadas a relaciones comerciales y operaciones digitales.</p>
-          <p class="site-footer__legal-note">Espacio reservado para razón social, número de registro, NIF y domicilio social oficiales.</p>
+          <p class="site-footer__summary">
+            Independent consultancy for financial disputes, documentary preparation and regulatory correspondence.
+          </p>
+          <ul class="site-footer__registry" aria-label="Company details">
+            <li><span>Operating Name</span><strong>SFC Advisory</strong></li>
+            <li><span>Coverage</span><strong>United Kingdom and Europe</strong></li>
+            <li><span>Publication Status</span><strong>Corporate registration details supplied during onboarding and engagement.</strong></li>
+          </ul>
         </article>
 
-        <nav class="site-footer__group" aria-label="Mapa">
-          <h3 class="site-footer__title">Mapa</h3>
-          <a class="site-footer__link" href="index.html">Inicio</a>
-          <a class="site-footer__link" href="about.html">Empresa</a>
-          <a class="site-footer__link" href="index.html#services">Servicios</a>
-          <a class="site-footer__link" href="index.html#blog">Artículos</a>
-          <a class="site-footer__link" href="contact.html">Contacto</a>
+        <nav class="site-footer__group" aria-label="Main links">
+          <h3 class="site-footer__title">Navigation</h3>
+          <a class="site-footer__link" href="index.html">Home</a>
+          <a class="site-footer__link" href="index.html#services">Services</a>
+          <a class="site-footer__link" href="about.html">About Us</a>
+          <a class="site-footer__link" href="contact.html">Contact</a>
         </nav>
 
-        <nav class="site-footer__group" aria-label="Servicios">
-          <h3 class="site-footer__title">Servicios</h3>
-          <a class="site-footer__link" href="services/acompanamiento-juridico.html">Resolución prejudicial</a>
-          <a class="site-footer__link" href="services/gestion-riesgos-pagos.html">Riesgos y pagos</a>
-          <a class="site-footer__link" href="services/proteccion-consumidor-digital.html">Consumidor digital</a>
-          <a class="site-footer__link" href="services/documentacion-juridica.html">Documentación jurídica</a>
+        <nav class="site-footer__group" aria-label="Legal pages">
+          <h3 class="site-footer__title">Policies</h3>
+          <a class="site-footer__link" href="legal/privacy-policy.html">Privacy Policy</a>
+          <a class="site-footer__link" href="legal/terms-of-service.html">Terms of Service</a>
+          <a class="site-footer__link" href="legal/cookie-policy.html">Cookie Policy</a>
         </nav>
 
-        <section class="site-footer__group" aria-label="Aviso">
-          <h3 class="site-footer__title">Aviso jurídico</h3>
-          <p class="site-footer__summary">La organización presta servicios de consultoría y apoyo documental. No es una entidad bancaria ni presta servicios financieros regulados.</p>
+        <section class="site-footer__group" aria-label="Legal notice">
+          <h3 class="site-footer__title">Legal Notice</h3>
+          <p class="site-footer__legal-note">
+            SFC Advisory is an independent consultancy. The website describes administrative support, documentary preparation and cross-border dispute consultancy only. It does not offer regulated legal services.
+          </p>
         </section>
       </div>
 
       <div class="site-footer__bottom">
         <div class="site-footer__bottom-main">
-          <p class="site-footer__copy">&copy; <span data-current-year>2026</span> Influere Consultoría.</p>
-          <p class="site-footer__legal">La apertura de un encargo profesional requiere revisión preliminar y acuerdo escrito de alcance.</p>
+          <p class="site-footer__copy">&copy; <span data-current-year>2026</span> SFC Advisory. All rights reserved.</p>
+          <p class="site-footer__legal">Corporate information and consultancy enquiries only.</p>
         </div>
-        <nav class="site-footer__policies" aria-label="Políticas">
-          <a class="site-footer__policy-link" href="legal/privacy-policy.html">Política de privacidad</a>
-          <a class="site-footer__policy-link" href="legal/user-agreement.html">Acuerdo de usuario</a>
+        <nav class="site-footer__policies" aria-label="Legal policies">
+          <a class="site-footer__policy-link" href="legal/privacy-policy.html">Privacy Policy</a>
+          <a class="site-footer__policy-link" href="legal/terms-of-service.html">Terms of Service</a>
+          <a class="site-footer__policy-link" href="legal/cookie-policy.html">Cookie Policy</a>
         </nav>
       </div>
     </div>
